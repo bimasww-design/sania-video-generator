@@ -1,0 +1,15 @@
+{
+  "name": "sania-video-generator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source Sania backend connector for a self-hosted ComfyUI server",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "check": "node --check backend/server.js && node --check backend/comfyui.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
